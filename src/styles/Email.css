@@ -1,0 +1,257 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  background: #000;
+  font-family: "Poppins", sans-serif;
+}
+
+.email-page {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  background: #000;
+}
+
+.email-container {
+  position: relative;
+  width: 100%;
+  max-width: 430px;
+  height: 100vh;
+  min-height: 700px;
+  overflow: hidden;
+  background: #000;
+  color: #fff;
+}
+
+.email-logo {
+  position: absolute;
+  top: 78px;
+  left: 38px;
+  color: #fff;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 58px;
+  font-weight: 700;
+  line-height: 0.8;
+  letter-spacing: -5px;
+}
+
+.email-content {
+  position: absolute;
+  top: 185px;
+  left: 40px;
+  right: 40px;
+  width: calc(100% - 80px);
+}
+
+.email-content h1 {
+  margin: 0 0 30px;
+  color: #fff;
+  font-size: 25px;
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.email-input {
+  display: block;
+  width: 100%;
+  height: 49px;
+  padding: 0 24px;
+  border: 1.5px solid #3b3b3b;
+  border-radius: 9px;
+  outline: none;
+  background: #000;
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+}
+
+.email-input::placeholder {
+  color: #3d3d3d;
+  opacity: 1;
+}
+
+.email-input:focus {
+  border-color: #555;
+}
+
+.email-error {
+  margin-top: 6px;
+  color: #ff4d6d;
+  font-size: 11px;
+}
+
+.email-proceed {
+  display: block;
+  width: 100%;
+  height: 47px;
+  margin-top: 25px;
+  border: none;
+  border-radius: 9px;
+  background: #fff;
+  color: #111;
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+.email-proceed:hover {
+  transform: scale(1.01);
+}
+
+.email-proceed:active {
+  transform: scale(0.98);
+}
+
+.newsletter {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 18px;
+  color: #fff;
+  font-size: 16px;
+  line-height: 1.3;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+.newsletter input {
+  appearance: none;
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  margin: 0;
+  border: 2px solid #3a3a3a;
+  border-radius: 7px;
+  background: #000;
+  cursor: pointer;
+}
+
+.newsletter input:checked {
+  border-color: #a64cff;
+  background: #a64cff;
+}
+
+.newsletter input:checked::after {
+  content: "✓";
+  display: flex;
+  width: 100%;
+  height: 100%;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.newsletter span {
+  color: #fff;
+}
+
+@media (max-width: 480px) {
+  .email-container {
+    width: 100%;
+    height: 100vh;
+    min-height: 700px;
+  }
+
+  .email-logo {
+    top: 78px;
+    left: 38px;
+    font-size: 58px;
+  }
+
+  .email-content {
+    top: 185px;
+    left: 40px;
+    right: 40px;
+    width: calc(100% - 80px);
+  }
+
+  .email-content h1 {
+    margin-bottom: 30px;
+    font-size: 25px;
+  }
+
+  .email-input {
+    height: 49px;
+    padding: 0 24px;
+    font-size: 15px;
+  }
+
+  .email-proceed {
+    height: 47px;
+    margin-top: 25px;
+    font-size: 16px;
+  }
+
+  .newsletter {
+    margin-top: 18px;
+    gap: 10px;
+    font-size: 16px;
+  }
+
+  .newsletter input {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+@media (max-height: 750px) {
+  .email-logo {
+    top: 55px;
+  }
+
+  .email-content {
+    top: 150px;
+  }
+
+  .email-content h1 {
+    margin-bottom: 25px;
+    font-size: 23px;
+  }
+
+  .email-proceed {
+    margin-top: 20px;
+  }
+
+  .newsletter {
+    margin-top: 15px;
+  }
+}
+
+.email-proceed:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.email-proceed:disabled:hover {
+  transform: none;
+}
+
+.email-input:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.newsletter input:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

@@ -1,0 +1,155 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  background: #000;
+  font-family: "Poppins", sans-serif;
+}
+
+.location-page {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #000;
+}
+
+.location-container {
+  position: relative;
+  width: 100%;
+  max-width: 430px;
+  height: 100vh;
+  min-height: 700px;
+  overflow: hidden;
+  background: #000;
+}
+
+.location-logo {
+  position: absolute;
+  top: 170px;
+  left: 32px;
+  color: #fff;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 82px;
+  font-weight: 700;
+  line-height: 0.8;
+  letter-spacing: -7px;
+}
+
+.location-content {
+  position: absolute;
+  top: 485px;
+  left: 32px;
+  right: 32px;
+  width: calc(100% - 64px);
+}
+
+.location-content h1 {
+  margin: 0;
+  color: #fff;
+  font-size: 25px;
+  line-height: 1.35;
+  font-weight: 800;
+  letter-spacing: -0.4px;
+  text-align: left;
+}
+
+.location-content h1 span {
+  color: #a64cff;
+}
+
+.location-button {
+  position: absolute;
+  left: 32px;
+  right: 32px;
+  bottom: 55px;
+  width: calc(100% - 64px);
+  height: 62px;
+  border: none;
+  border-radius: 9px;
+  background: #fff;
+  color: #b8b8b8;
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    transform 0.2s ease,
+    color 0.2s ease;
+}
+
+.location-button:hover {
+  color: #555;
+  transform: scale(1.01);
+}
+
+.location-button:active {
+  transform: scale(0.98);
+}
+
+@media (max-width: 480px) {
+  .location-container {
+    width: 100%;
+    height: 100vh;
+    min-height: 700px;
+  }
+
+  .location-logo {
+    top: 170px;
+    left: 32px;
+    font-size: 82px;
+  }
+
+  .location-content {
+    top: 485px;
+    left: 32px;
+    right: 32px;
+    width: calc(100% - 64px);
+  }
+
+  .location-content h1 {
+    font-size: 24px;
+    line-height: 1.35;
+  }
+
+  .location-button {
+    left: 32px;
+    right: 32px;
+    bottom: 55px;
+    width: calc(100% - 64px);
+    height: 60px;
+    font-size: 16px;
+  }
+}
+
+@media (max-height: 750px) {
+  .location-logo {
+    top: 110px;
+  }
+
+  .location-content {
+    top: 320px;
+  }
+
+  .location-content h1 {
+    font-size: 21px;
+  }
+
+  .location-button {
+    bottom: 25px;
+    height: 56px;
+  }
+}
